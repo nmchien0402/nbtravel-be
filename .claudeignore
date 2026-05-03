@@ -1,0 +1,30 @@
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Maven wrapper & cache
+.mvn/
+~/.m2/repository/
+
+# Build output (quan trọng nhất - thường rất nặng)
+target/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment & secrets
+.env
+.env.local
+application-local.properties
+application-secret.properties
+
+# Test reports (Claude không cần đọc)
+target/surefire-reports/
+target/site/
